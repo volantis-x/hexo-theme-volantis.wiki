@@ -1,3 +1,3 @@
-Welcome to the hexo-theme-material-x wiki!
+Welcome to the hexo-theme-volantis wiki!
 
-https://xaoxuu.com/wiki/material-x/
+https://volantis.js.org
